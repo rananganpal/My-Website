@@ -1,0 +1,183 @@
+/* ============================= */
+/* GLOBAL STYLES */
+/* ============================= */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #1a1a2e, #162447, #1f4068, #e43f5a);
+    background-size: 400% 400%;
+    animation: gradientBG 15s ease infinite;
+    color: #fff;
+    text-align: center;
+    transition: 0.5s;
+}
+
+/* Animated gradient background */
+@keyframes gradientBG {
+    0% {background-position:0% 50%;}
+    50% {background-position:100% 50%;}
+    100% {background-position:0% 50%;}
+}
+
+/* ============================= */
+/* BULB SWITCH */
+/* ============================= */
+.bulb-container {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+
+.bulb {
+    width: 70px;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+.bulb.off {
+    filter: drop-shadow(0 0 0px transparent);
+    opacity: 0.6;
+}
+
+.party .bulb {
+    filter: drop-shadow(0 0 30px yellow);
+    animation: bulbGlow 1.5s infinite ease-in-out;
+}
+
+@keyframes bulbGlow {
+    0% { filter: drop-shadow(0 0 10px yellow); }
+    50% { filter: drop-shadow(0 0 35px yellow); }
+    100% { filter: drop-shadow(0 0 10px yellow); }
+}
+
+/* ============================= */
+/* CONTAINER */
+.container {
+    margin-top: 130px;
+}
+
+/* ============================= */
+/* LOGIN BOX */
+.login-box {
+    width: 380px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 15px;
+    background: rgba(0,0,0,0.45);
+    backdrop-filter: blur(8px);
+    border: 2px solid transparent;
+    box-shadow: 0 0 20px rgba(255,255,255,0.15);
+    transition: 0.4s;
+}
+
+/* Neon border animation in party mode */
+.party .login-box {
+    animation: neonBorder 4s infinite linear;
+}
+
+@keyframes neonBorder {
+    0% { box-shadow: 0 0 15px red; border-color: red; }
+    25% { box-shadow: 0 0 15px yellow; border-color: yellow; }
+    50% { box-shadow: 0 0 15px cyan; border-color: cyan; }
+    75% { box-shadow: 0 0 15px magenta; border-color: magenta; }
+    100% { box-shadow: 0 0 15px red; border-color: red; }
+}
+
+/* ============================= */
+/* INPUT FIELDS */
+.login-box input {
+    width: 90%;
+    padding: 14px;
+    margin: 14px 0;
+    border-radius: 8px;
+    border: 2px solid transparent;
+    background: rgba(255,255,255,0.2);
+    color: #fff;
+    font-size: 16px;
+    transition: 0.4s;
+}
+
+.login-box input:focus {
+    outline: none;
+    border-color: #00ffff;
+    box-shadow: 0 0 10px #00ffff;
+}
+
+/* Animated rainbow input borders in party mode */
+.party .login-box input {
+    animation: inputBorder 3s infinite linear;
+}
+
+@keyframes inputBorder {
+    0% { border-color: red; }
+    25% { border-color: yellow; }
+    50% { border-color: cyan; }
+    75% { border-color: magenta; }
+    100% { border-color: red; }
+}
+
+/* ============================= */
+/* LOGIN BUTTON */
+.login-btn {
+    width: 95%;
+    padding: 14px;
+    background: linear-gradient(45deg, #ff416c, #ff4b2b);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    color: #fff;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.login-btn:hover {
+    transform: scale(1.05);
+    background: linear-gradient(45deg, #ff4b2b, #ff416c);
+}
+
+/* Party mode button pulse */
+.party .login-btn {
+    animation: buttonPulse 3s infinite linear;
+}
+
+@keyframes buttonPulse {
+    0% { background: red; }
+    25% { background: yellow; }
+    50% { background: cyan; }
+    75% { background: magenta; }
+    100% { background: red; }
+}
+
+/* ============================= */
+/* FORGOT PASSWORD LINK */
+.forgot {
+    text-align: right;
+    width: 90%;
+    margin: auto;
+    margin-bottom: 12px;
+}
+
+.forgot a {
+    color: #00ffff;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.forgot a:hover {
+    transform: scale(1.1);
+    text-shadow: 0 0 12px white;
+}
+
+/* Party mode glow */
+.party .forgot a {
+    animation: forgotGlow 2s infinite linear;
+}
+
+@keyframes forgotGlow {
+    0% { color: red; text-shadow: 0 0 10px red; }
+    25% { color: yellow; text-shadow: 0 0 10px yellow; }
+    50% { color: cyan; text-shadow: 0 0 10px cyan; }
+    75% { color: magenta; text-shadow: 0 0 10px magenta; }
+    100% { color: red; text-shadow: 0 0 10px red; }
+}
